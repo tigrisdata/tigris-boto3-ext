@@ -65,6 +65,7 @@ uv run pytest tests/integration/test_notifications.py  # object notifications
 uv run pytest tests/integration/test_migration.py      # data migration
 uv run pytest tests/integration/test_restore.py        # archive restore
 uv run pytest tests/integration/test_presign.py        # presigned URLs
+uv run pytest tests/integration/test_object_lock.py    # Object Lock (GOVERNANCE only)
 uv run pytest tests/integration/test_access_keys.py    # access key scope (needs AWS_ENDPOINT_URL_IAM)
 uv run pytest tests/integration/test_snapshots.py      # snapshots, including deletion
 uv run pytest tests/integration/test_forks.py          # forks

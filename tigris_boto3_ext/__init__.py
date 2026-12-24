@@ -22,6 +22,11 @@ from .buckets.info import get_bucket_info, get_bucket_metadata, has_snapshot_ena
 from .buckets.listing import list_buckets
 from .buckets.migration import set_bucket_migration
 from .buckets.notifications import set_bucket_notifications
+from .buckets.object_lock import (
+    enable_bucket_object_lock,
+    get_bucket_object_lock,
+    set_bucket_default_retention,
+)
 from .buckets.settings import update_bucket
 from .buckets.snapshots import (
     TigrisSnapshot,
@@ -66,6 +71,7 @@ from .objects.migration import (
     migrate_object,
     with_list_source,
 )
+from .objects.object_lock import get_object_lock
 from .objects.presign import presign
 from .objects.rename import TigrisRename, rename_object, with_rename
 from .objects.restore import get_restore_info, restore_object
@@ -117,6 +123,11 @@ __all__ = [
     "update_bucket",
     # Object notifications
     "set_bucket_notifications",
+    # Object Lock
+    "get_bucket_object_lock",
+    "enable_bucket_object_lock",
+    "set_bucket_default_retention",
+    "get_object_lock",
     # Access key scope
     "TigrisAccessKeyScope",
     "with_access_key_scope",
