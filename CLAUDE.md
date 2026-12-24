@@ -32,7 +32,7 @@ uv build
 
 ## Architecture
 
-This library extends boto3's S3 client with Tigris-specific features (snapshots, forks, soft delete, bundle API) without modifying boto3 itself.
+This library extends boto3's S3 client with Tigris-specific features (snapshots, forks, soft delete, Object Lock, bundle API) without modifying boto3 itself.
 
 ### Module layout
 
@@ -51,6 +51,7 @@ tigris_boto3_ext/
 │   ├── create.py        # TigrisBucketOptions, with_bucket_options, create_bucket
 │   ├── settings.py      # update_bucket
 │   ├── notifications.py # set_bucket_notifications
+│   ├── object_lock.py   # get_bucket_object_lock, enable_bucket_object_lock, set_bucket_default_retention
 │   ├── migration.py     # set_bucket_migration
 │   ├── delete.py        # TigrisSoftDeleteEnabled, soft_delete_enabled, create_soft_delete_bucket, force_delete_bucket, list_deleted_buckets, restore_bucket, set_bucket_soft_delete
 │   ├── snapshots.py     # TigrisSnapshotEnabled, TigrisSnapshot, snapshot_enabled, with_snapshot, create_snapshot_bucket, create_snapshot, list_snapshots, delete_snapshot, get_snapshot_version
@@ -65,6 +66,7 @@ tigris_boto3_ext/
     ├── delete.py        # TigrisSoftDeleteView, with_soft_delete_view, list_deleted_objects, list_deleted_object_versions, purge_deleted_object, restore_deleted_object
     ├── migration.py     # TigrisListSource, with_list_source, migrate_object, is_object_migrated, list_objects_from_source
     ├── restore.py       # restore_object, get_restore_info
+    ├── object_lock.py   # get_object_lock
     ├── presign.py       # presign
     └── bundle.py        # BundleError, BundleResponse, bundle_objects
 ```
