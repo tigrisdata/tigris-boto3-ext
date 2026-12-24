@@ -81,7 +81,7 @@ from .objects.snapshots import (
     list_objects_from_snapshot,
 )
 
-__version__ = "0.9.0"
+__version__ = "0.10.0"
 
 __all__ = [
     # Bucket info
